@@ -1,0 +1,67 @@
+{
+  "063/100006|1207011|UL. JÓZEFA PIŁSUDSKIEGO 61": {
+    "lat": 49.716532,
+    "lon": 20.411053,
+    "approx": false
+  },
+  "065/300012|1263011|UL. ELJASZA GOLDHAMMERA 10": {
+    "lat": 50.012378,
+    "lon": 20.988074,
+    "approx": true
+  },
+  "061/100064|1261029|UL. KRONIKARZA GALLA 25": {
+    "lat": 50.071905,
+    "lon": 19.913036,
+    "approx": false
+  },
+  "061/200425|1261011|UL. BUDZISZYŃSKA 1": {
+    "lat": 50.095899,
+    "lon": 19.994051,
+    "approx": false
+  },
+  "061/200513|1206114|UL. KS. J. POPIEŁUSZKI 5": {
+    "lat": 49.974751,
+    "lon": 19.82657,
+    "approx": true
+  },
+  "063/200059|1262011|UL. 1 BRYGADY 4A": {
+    "lat": 49.609234,
+    "lon": 20.722402,
+    "approx": false
+  },
+  "061/200365|1261011|UL. UŁANÓW 29": {
+    "lat": 50.078791,
+    "lon": 19.983371,
+    "approx": false
+  },
+  "065/100181|1202024|UL. TADEUSZA KOŚCIUSZKI 68": {
+    "lat": 49.969061,
+    "lon": 20.590824,
+    "approx": false
+  },
+  "061/200053|1261011|UL. WESTERPLATTE 18/4": {
+    "lat": 50.062285,
+    "lon": 19.944775,
+    "approx": false
+  },
+  "061/200052|1261049|UL. WIELICKA 25": {
+    "lat": 50.040419,
+    "lon": 19.962225,
+    "approx": false
+  },
+  "061/100007|1203034|UL. TOPOLOWA 16": {
+    "lat": 50.137188,
+    "lon": 19.42823,
+    "approx": false
+  },
+  "065/100019|1204024|UL. SZPITALNA 1": {
+    "lat": 50.17712,
+    "lon": 20.97569,
+    "approx": false
+  },
+  "063/100008|1205011|UL. WĘGIERSKA 21": {
+    "lat": 49.651115,
+    "lon": 21.162744,
+    "approx": false
+  }
+}

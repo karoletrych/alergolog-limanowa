@@ -1,0 +1,15 @@
+{
+  "name": "alergolog-limanowa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Alergo Limanowa – statyczna PWA do szukania alergologa w Limanowej i okolicy (NFZ + prywatnie).",
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "check": "node scripts/check.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

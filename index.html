@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Alergolodzy w Limanowej i okolicy: terminy NFZ, liczba oczekujących, placówki prywatne, ceny i kontakt. Porównaj i zadzwoń od razu.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0f766e">
+  <title>Alergo Limanowa – alergolodzy w Limanowej i okolicy (NFZ i prywatnie)</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Alergo Limanowa">
+  <meta property="og:title" content="Alergo Limanowa – znajdź alergologa w Limanowej i okolicy">
+  <meta property="og:description" content="Kolejki NFZ, placówki prywatne, ceny i kontakt w jednym miejscu.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <script>
+    try {
+      var savedTheme = JSON.parse(localStorage.getItem('alergo.v1') || '{}').theme;
+      if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.setAttribute('data-theme', savedTheme);
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="vendor/leaflet/leaflet.js"></script>
+  <script defer src="data/data.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.2-4.2"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.3s-7.8-4.6-7.8-10.2A4.4 4.4 0 0 1 12 7.2a4.4 4.4 0 0 1 7.8 2.9c0 5.6-7.8 10.2-7.8 10.2Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21 16.5v2.6a1.6 1.6 0 0 1-1.8 1.6 16.4 16.4 0 0 1-7.1-2.5 16 16 0 0 1-4.9-4.9A16.4 16.4 0 0 1 4.7 6.2 1.6 1.6 0 0 1 6.3 4.4h2.6a1.6 1.6 0 0 1 1.6 1.4c.1.9.3 1.7.6 2.5a1.6 1.6 0 0 1-.4 1.7L9.6 11.1a13 13 0 0 0 4.9 4.9l1.1-1.1a1.6 1.6 0 0 1 1.7-.4c.8.3 1.6.5 2.5.6a1.6 1.6 0 0 1 1.2 1.4Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20"/><circle cx="9" cy="7" r="3.5"/><path d="M22 20v-1.5a4 4 0 0 0-3-3.8M16 3.6a4 4 0 0 1 0 7.7"/></symbol>
+    <symbol id="i-child" viewBox="0 0 24 24"><circle cx="12" cy="6.8" r="3.1"/><path d="M6.5 21v-2.2a5.5 5.5 0 0 1 11 0V21"/><path d="m9.6 12.4 2.4 2.4 2.4-2.4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.2c0 4.7 3.2 8 7.5 9.8 4.3-1.8 7.5-5.1 7.5-9.8V6L12 3Z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3.5 7.5A2.5 2.5 0 0 1 6 5h12.5A2.5 2.5 0 0 1 21 7.5v9a2.5 2.5 0 0 1-2.5 2.5H6a2.5 2.5 0 0 1-2.5-2.5v-9Z"/><path d="M16 12h5"/><circle cx="16.5" cy="12" r=".7" fill="currentColor"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M10 6H6.5A2.5 2.5 0 0 0 4 8.5v9A2.5 2.5 0 0 0 6.5 20h9a2.5 2.5 0 0 0 2.5-2.5V14"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z"/></symbol>
+    <symbol id="i-install" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12"/><circle cx="4.2" cy="6.5" r=".9" fill="currentColor"/><circle cx="4.2" cy="12" r=".9" fill="currentColor"/><circle cx="4.2" cy="17.5" r=".9" fill="currentColor"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6.5 6-2.5 6 2.5 6-2.5v13.5l-6 2.5-6-2.5-6 2.5V6.5ZM9 4v13.5M15 6.5V20"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r=".9" fill="currentColor"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 4.2 2.8 17.3A2 2 0 0 0 4.5 20h15a2 2 0 0 0 1.7-2.7L13.7 4.2a2 2 0 0 0-3.4 0Z"/><path d="M12 9.5v4"/><circle cx="12" cy="16.6" r=".9" fill="currentColor"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 6 8-6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3Z"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></symbol>
+    <symbol id="i-navigation" viewBox="0 0 24 24"><path d="M20.5 3.5 3.8 10.2l6.5 2.8 2.8 6.5 7.4-16Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-hospital" viewBox="0 0 24 24"><path d="M4 21V8.5L12 4l8 4.5V21"/><path d="M9.5 21v-5h5v5M12 8.5v4M10 10.5h4"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20.5v-1a5.5 5.5 0 0 1 5.5-5.5h3a5.5 5.5 0 0 1 5.5 5.5v1"/></symbol>
+    <symbol id="i-brand" viewBox="0 0 48 48"><rect width="48" height="48" rx="14" fill="currentColor"/><path d="M24 10.5c-6.9 0-12.4 5.5-12.4 12.3 0 9 12.4 16.8 12.4 16.8s12.4-7.8 12.4-16.8c0-6.8-5.5-12.3-12.4-12.3Z" fill="#fff"/><path d="M21.6 18.2h4.8v3.1h3.1v4.8h-3.1v3.1h-4.8v-3.1h-3.1v-4.8h3.1z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#wyniki">Przejdź do wyników</a>
+
+<header class="site-header" id="gora">
+  <div class="container header-row">
+    <a class="brand" href="./" aria-label="Alergo Limanowa – początek strony">
+      <span class="brand-logo" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-brand"/></svg></span>
+      <span class="brand-text"><strong>Alergo</strong> Limanowa<small>alergolodzy w Limanowej i okolicy</small></span>
+    </a>
+    <div class="header-actions">
+      <button type="button" id="installBtn" class="btn btn-ghost btn-sm install-btn" hidden>
+        <svg class="ic" aria-hidden="true"><use href="#i-install"/></svg><span>Zainstaluj aplikację</span>
+      </button>
+      <button type="button" id="themeBtn" class="icon-btn" aria-label="Przełącz na tryb ciemny" title="Przełącz motyw">
+        <svg class="ic ic-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="ic ic-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> Limanowa i okolice • NFZ i prywatnie</p>
+        <h1 id="heroTitle">Znajdź alergologa <span class="hl">w Limanowej</span> i okolicy</h1>
+        <p class="lead">Porównaj średni czas oczekiwania na NFZ, sprawdź placówki prywatne, ceny i numery telefonów. Wszystko w jednym miejscu, także offline.</p>
+      </div>
+
+      <form class="search-panel" id="searchForm" role="search" autocomplete="off">
+        <label class="search-field" for="searchInput">
+          <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+          <span class="sr-only">Szukaj placówki, lekarza lub usługi</span>
+          <input id="searchInput" name="q" type="search" placeholder="Szukaj: placówka, ulica, lekarz, usługa…" enterkeyhint="search" autocomplete="off" spellcheck="false">
+          <button type="button" id="searchClear" class="search-clear" aria-label="Wyczyść wyszukiwanie" hidden>
+            <svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>
+          </button>
+        </label>
+        <div class="search-hints" aria-label="Przykładowe wyszukiwania">
+          <span class="hints-label">Popularne:</span>
+          <button type="button" class="hint-chip" data-query="dzieci">dla dzieci</button>
+          <button type="button" class="hint-chip" data-query="testy skórne">testy skórne</button>
+          <button type="button" class="hint-chip" data-query="odczulanie">odczulanie</button>
+          <button type="button" class="hint-chip" data-query="Kraków">Kraków</button>
+          <button type="button" class="hint-chip" data-query="Nowy Sącz">Nowy Sącz</button>
+        </div>
+      </form>
+
+      <dl class="hero-stats" id="heroStats" aria-label="Podsumowanie bazy placówek"></dl>
+    </div>
+  </section>
+
+  <section class="controls-section" aria-label="Filtry i sortowanie">
+    <div class="container">
+      <div class="controls card" role="group" aria-label="Filtry placówek">
+        <div class="control-group">
+          <span class="control-label" id="lblType">Płatność</span>
+          <div class="segmented" role="group" aria-labelledby="lblType" id="typeFilter">
+            <button type="button" class="seg-btn is-active" data-type="all" aria-pressed="true">Wszystkie</button>
+            <button type="button" class="seg-btn" data-type="nfz" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>NFZ</button>
+            <button type="button" class="seg-btn" data-type="private" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg>Prywatnie</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <span class="control-label" id="lblRange">Odległość od centrum Limanowej</span>
+          <div class="chips" role="group" aria-labelledby="lblRange" id="rangeFilter">
+            <button type="button" class="chip-btn" data-range="city" aria-pressed="false">Limanowa</button>
+            <button type="button" class="chip-btn is-active" data-range="30" aria-pressed="true">do 30 km</button>
+            <button type="button" class="chip-btn" data-range="60" aria-pressed="false">do 60 km</button>
+            <button type="button" class="chip-btn" data-range="all" aria-pressed="false">cała Małopolska</button>
+          </div>
+        </div>
+
+        <div class="control-group control-toggles">
+          <span class="control-label">Udogodnienia</span>
+          <div class="toggles">
+            <label class="toggle">
+              <input type="checkbox" id="childrenToggle">
+              <span class="toggle-track" aria-hidden="true"><span class="toggle-thumb"></span></span>
+              <span class="toggle-text"><svg class="ic" aria-hidden="true"><use href="#i-child"/></svg>Przyjmuje dzieci</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" id="favToggle">
+              <span class="toggle-track" aria-hidden="true"><span class="toggle-thumb"></span></span>
+              <span class="toggle-text"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Ulubione (<span id="favCount">0</span>)</span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="results container" id="wyniki" aria-labelledby="resultsTitle">
+    <div class="results-head">
+      <div class="results-heading">
+        <h2 id="resultsTitle">Wyniki</h2>
+        <p class="results-summary" id="resultsSummary" aria-live="polite"></p>
+      </div>
+      <div class="results-tools">
+        <label class="sort-wrap" for="sortSelect">
+          <span class="sort-label">Sortuj</span>
+          <span class="select-shell">
+            <select id="sortSelect">
+              <option value="distance">Najbliżej Limanowej</option>
+              <option value="wait">Najkrótszy czas oczekiwania (NFZ)</option>
+              <option value="awaiting">Najmniej osób w kolejce (NFZ)</option>
+              <option value="name">Nazwa A–Z</option>
+            </select>
+            <svg class="ic select-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+          </span>
+        </label>
+        <div class="view-toggle" role="group" aria-label="Sposób wyświetlania">
+          <button type="button" class="view-btn is-active" data-view="list" aria-pressed="true">
+            <svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><span>Lista</span>
+          </button>
+          <button type="button" class="view-btn" data-view="map" aria-pressed="false">
+            <svg class="ic" aria-hidden="true"><use href="#i-map"/></svg><span>Mapa</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="active-filters" id="activeFilters" hidden></div>
+
+    <p class="wait-legend" id="waitLegend">
+      <span class="legend-title">Średni czas oczekiwania NFZ:</span>
+      <span class="legend-item"><i class="dot tone-green" aria-hidden="true"></i> do 30 dni</span>
+      <span class="legend-item"><i class="dot tone-amber" aria-hidden="true"></i> 31–90 dni</span>
+      <span class="legend-item"><i class="dot tone-red" aria-hidden="true"></i> powyżej 90 dni</span>
+      <span class="legend-item"><i class="dot tone-muted" aria-hidden="true"></i> brak danych</span>
+    </p>
+
+    <div class="map-panel" id="mapPanel" hidden>
+      <div class="map-toolbar">
+        <div class="map-legend" aria-hidden="true">
+          <span><i class="map-dot map-dot-nfz"></i> NFZ</span>
+          <span><i class="map-dot map-dot-private"></i> Prywatnie</span>
+        </div>
+        <p class="map-hint">Kliknij znacznik, aby zobaczyć szczegóły placówki.</p>
+      </div>
+      <div id="map" class="map" role="application" aria-label="Mapa placówek"></div>
+      <p class="map-note">Kafelki mapy ładują się z internetu (OpenStreetMap). Bez połączenia zobaczysz listę placówek.</p>
+    </div>
+
+    <div class="cards" id="cards"></div>
+
+    <div class="empty card" id="empty" hidden>
+      <span class="empty-ico" aria-hidden="true"><svg class="ic"><use href="#i-search"/></svg></span>
+      <h3>Brak placówek dla wybranych filtrów</h3>
+      <p id="emptyText">Spróbuj rozszerzyć zasięg wyszukiwania, zmienić płatność lub wyczyścić wyszukiwanie.</p>
+      <button type="button" class="btn btn-primary" id="resetFiltersBtn">Wyczyść filtry</button>
+    </div>
+
+    <div class="load-more-wrap">
+      <button type="button" class="btn btn-secondary" id="showMoreBtn" hidden></button>
+    </div>
+  </section>
+
+  <section class="info container" id="informacje" aria-labelledby="infoTitle">
+    <div class="info-head">
+      <p class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg> Zanim zadzwonisz</p>
+      <h2 id="infoTitle">Praktyczne informacje</h2>
+    </div>
+    <div class="info-grid">
+      <article class="info-card">
+        <span class="info-ico ico-nfz" aria-hidden="true"><svg class="ic"><use href="#i-shield"/></svg></span>
+        <h3>NFZ – bezpłatnie, ze skierowaniem</h3>
+        <p>Do poradni alergologicznej na NFZ potrzebujesz skierowania (e-skierowania) od lekarza rodzinnego lub specjalisty. W rejestracji podaj kod resortowy <strong>1010</strong>. Termin zależy od kolejki; jeśli sprawa jest pilna, lekarz może oznaczyć skierowanie jako pilne.</p>
+      </article>
+      <article class="info-card">
+        <span class="info-ico ico-private" aria-hidden="true"><svg class="ic"><use href="#i-wallet"/></svg></span>
+        <h3>Prywatnie – zwykle bez skierowania</h3>
+        <p>Wizyta prywatna jest płatna według cennika placówki, często bez skierowania i z krótszym czasem oczekiwania. Ceny w aplikacji są orientacyjne i mogą się zmienić – potwierdź je w rejestracji.</p>
+      </article>
+      <article class="info-card">
+        <span class="info-ico ico-kids" aria-hidden="true"><svg class="ic"><use href="#i-child"/></svg></span>
+        <h3>Wizyta z dzieckiem</h3>
+        <p>Plakietka <span class="badge badge-kids badge-inline"><svg class="ic" aria-hidden="true"><use href="#i-child"/></svg>Dzieci</span> oznacza placówki, które przyjmują pacjentów niepełnoletnich. Skierowanie dla dziecka wystawia pediatra lub lekarz rodzinny. Szczegóły (np. wiek pacjenta) znajdziesz w opisie placówki.</p>
+      </article>
+      <article class="info-card info-card-alert">
+        <span class="info-ico ico-alert" aria-hidden="true"><svg class="ic"><use href="#i-alert"/></svg></span>
+        <h3>Kiedy potrzebna jest pilna pomoc?</h3>
+        <p><strong>Duszność, obrzęk języka lub gardła, gwałtownie narastająca pokrzywka z trudnością w oddychaniu, omdlenie</strong> to stany zagrożenia życia – dzwoń pod <a href="tel:112"><strong>112</strong></a> lub jedź na najbliższy oddział ratunkowy (SOR). Aplikacja służy do planowania wizyt, a nie do pilnej pomocy medycznej.</p>
+      </article>
+      <article class="info-card">
+        <span class="info-ico ico-info" aria-hidden="true"><svg class="ic"><use href="#i-database"/></svg></span>
+        <h3>Skąd pochodzą dane?</h3>
+        <p>Kolejki NFZ pochodzą z oficjalnego API <a href="https://api.nfz.gov.pl/app-itl-api/" target="_blank" rel="noopener">Terminy Leczenia</a> (województwo małopolskie, poradnie alergologiczne) i są odświeżane automatycznie dwa razy dziennie. Dane o placówkach prywatnych, cennikach i lekarzach pochodzą ze stron placówek oraz ZnanyLekarz (weryfikacja: <span data-bind="checked">–</span>).</p>
+      </article>
+      <article class="info-card">
+        <span class="info-ico ico-neutral" aria-hidden="true"><svg class="ic"><use href="#i-clock"/></svg></span>
+        <h3>O czym pamiętać?</h3>
+        <p>„Średni czas oczekiwania” to średnia liczba dni podana przez świadczeniodawcę za dany miesiąc – <strong>nie jest to gwarantowany termin</strong>. Kolejki i ceny zmieniają się, dlatego przed wizytą potwierdź wszystko telefonicznie. To nieoficjalna aplikacja, niezwiązana z NFZ ani placówkami.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-logo brand-logo-sm" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-brand"/></svg></span>
+      <div>
+        <p class="footer-title">Alergo Limanowa</p>
+        <p class="footer-note">Nieoficjalna aplikacja informacyjna. Nie stanowi porady medycznej.</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p>Kolejki NFZ: aktualizacja <span data-bind="updated">–</span></p>
+      <p>Placówki prywatne: weryfikacja <span data-bind="checked">–</span></p>
+      <p class="footer-links">
+        <a href="https://terminyleczenia.nfz.gov.pl/" target="_blank" rel="noopener">Wyszukiwarka NFZ <svg class="ic ic-xs" aria-hidden="true"><use href="#i-external"/></svg></a>
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+        <a href="https://github.com/karoletrych/alergolog-limanowa" target="_blank" rel="noopener">Kod źródłowy <svg class="ic ic-xs" aria-hidden="true"><use href="#i-external"/></svg></a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<dialog id="placeDialog" class="sheet" aria-labelledby="sheetTitle">
+  <div class="sheet-inner" id="sheetContent"></div>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div class="noscript">Alergo Limanowa wymaga włączonego JavaScriptu, aby wyświetlić listę placówek i filtry.</div>
+</noscript>
+
+</body>
+</html>

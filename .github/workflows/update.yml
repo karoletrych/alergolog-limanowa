@@ -1,0 +1,71 @@
+name: Aktualizacja danych NFZ
+
+on:
+  schedule:
+    # Dwa razy dziennie: ok. 06:23 i 16:23 czasu warszawskiego (CET/CEST zależnie od pory roku).
+    - cron: '23 5,15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publikacja-alergo-limanowa
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Ustaw Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - name: Sprawdź dane przed aktualizacją
+        run: npm run check
+
+      - name: Pobierz kolejki NFZ i wygeneruj dane
+        run: npm run update
+
+      - name: Sprawdź wygenerowane dane
+        run: npm run check
+
+      - name: Zapisz zmiany, jeśli są
+        id: commit
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Brak zmian w danych — nic nie commituję."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/data.json data/data.js
+          git commit -m "chore: aktualizacja danych NFZ $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Przebuduj stronę GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for attempt in 1 2 3 4 5; do
+            if gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" --silent; then
+              echo "Zlecono przebudowę GitHub Pages."
+              exit 0
+            fi
+            echo "Próba $attempt nie powiodła się — ponawiam za 10 s..."
+            sleep 10
+          done
+          echo "Nie udało się zlecić przebudowy Pages (zmiany i tak trafiły na main — Pages zwykle przebuduje się sam)." >&2
+          exit 1
