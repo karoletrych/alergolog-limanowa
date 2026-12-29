@@ -1,7 +1,7 @@
 // Plik generowany automatycznie przez scripts/update.mjs – nie edytuj ręcznie.
 window.ALERGO_DATA = {
   "meta": {
-    "updatedAt": "2026-12-29T10:39:55.361Z",
+    "updatedAt": "2026-12-29T10:48:21.832Z",
     "curatedCheckedAt": "2026-12-29",
     "origin": {
       "name": "Limanowa",
@@ -4600,7 +4600,7 @@ window.ALERGO_DATA = {
       "childrenNote": "Dzieci i dorośli",
       "audience": "Dzieci i dorośli",
       "priceFrom": 250,
-      "priceNote": "Konsultacja alergologiczna • cena wg strony placówki",
+      "priceNote": "Konsultacja alergologiczna • cena wg strony placówki (29.12.2026)",
       "prices": [
         {
           "label": "Konsultacja alergologiczna",
