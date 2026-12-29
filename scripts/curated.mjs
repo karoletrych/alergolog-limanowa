@@ -164,7 +164,7 @@ export const curated = [
     childrenNote: 'Dzieci i dorośli',
     audience: 'Dzieci i dorośli',
     priceFrom: 250,
-    priceNote: 'Konsultacja alergologiczna • cena wg strony placówki',
+    priceNote: 'Konsultacja alergologiczna • cena wg strony placówki (29.12.2026)',
     description:
       'Prywatna poradnia alergologiczna dla dorosłych i dzieci. Diagnostyka i leczenie alergii pokarmowych, oddechowych i skórnych, testy skórne punktowe, testy płatkowe T.R.U.E. TEST oraz odczulanie.',
     doctors: [
