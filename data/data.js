@@ -1,7 +1,7 @@
 // Plik generowany automatycznie przez scripts/update.mjs – nie edytuj ręcznie.
 window.ALERGO_DATA = {
   "meta": {
-    "updatedAt": "2026-12-31T13:17:57.589Z",
+    "updatedAt": "2027-01-01T13:49:00.381Z",
     "curatedCheckedAt": "2026-12-29",
     "origin": {
       "name": "Limanowa",
@@ -101,8 +101,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e2-d9e7-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-d9e8-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-2ae1-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-2ae2-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 13,
@@ -173,8 +173,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-da1f-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-da20-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-2b19-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-2b1a-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 4,
@@ -245,8 +245,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-d3bd-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-d3be-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-24b1-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-24b2-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 13,
@@ -317,8 +317,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-d3bf-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-d3c0-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-24b3-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-24b4-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 33,
@@ -389,8 +389,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-f963-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-f964-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-4fe7-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-4fe8-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 36,
@@ -461,8 +461,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e2-e581-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-e582-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-3673-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-3674-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 16,
@@ -533,8 +533,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e4-c1d9-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e4-c1da-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e79-1695-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e79-1696-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 26,
@@ -605,8 +605,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-e6f7-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-e6f8-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-37e9-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-37ea-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 2,
@@ -677,8 +677,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e0-4ad9-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e0-4ada-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e74-9be5-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e74-9be6-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": null,
@@ -749,8 +749,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e5-2549-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e5-254a-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e79-7bcd-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e79-7bce-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 24,
@@ -821,8 +821,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e4-d79f-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e4-d7a0-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e79-29ad-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e79-29ae-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 4,
@@ -893,8 +893,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-b3f7-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-b3f8-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-0a99-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-0a9a-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 161,
@@ -965,8 +965,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e5-30e5-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e5-30e6-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e79-853f-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e79-8540-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 29,
@@ -1037,8 +1037,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e0-b4d1-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e0-b4d2-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e75-06fb-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e75-06fc-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 150,
@@ -1109,8 +1109,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-f17d-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-f17e-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-3d45-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-3d46-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 54,
@@ -1181,8 +1181,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e3-01c3-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e3-01c4-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-53e3-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-53e4-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 336,
@@ -1253,8 +1253,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e2-b8bb-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-b8bc-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-0f6f-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-0f70-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 19,
@@ -1325,8 +1325,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e4-826d-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e4-826e-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e78-d355-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e78-d356-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 222,
@@ -1397,8 +1397,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e0-5829-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e0-582a-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e74-a921-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e74-a922-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 266,
@@ -1469,8 +1469,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e0-517f-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e0-5180-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e74-a281-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e74-a282-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 60,
@@ -1541,8 +1541,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e2-b46b-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-b46c-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-0b0d-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-0b0e-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 58,
@@ -1613,8 +1613,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-d813-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-d814-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-290f-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-2910-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 81,
@@ -1685,8 +1685,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-d815-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-d816-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-2911-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-2912-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 230,
@@ -1757,8 +1757,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e0-0b29-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e0-0b2a-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e74-5a69-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e74-5a6a-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 119,
@@ -1829,8 +1829,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e0-0b27-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e0-0b28-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e74-5a67-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e74-5a68-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 77,
@@ -1901,8 +1901,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-da1d-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-da1e-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-2b17-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-2b18-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 16,
@@ -1973,8 +1973,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-ccd5-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-ccd6-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-1dcb-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-1dcc-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 7,
@@ -2045,8 +2045,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-d33d-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-d33e-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-2431-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-2432-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 16,
@@ -2117,8 +2117,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e4-7b0f-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e4-7b10-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e78-cbff-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e78-cc00-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 191,
@@ -2189,8 +2189,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e0-ad5f-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e0-ad60-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e75-01c5-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e75-01c6-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 68,
@@ -2261,8 +2261,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e2-82f3-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-82f4-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e76-d3e1-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e76-d3e2-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 785,
@@ -2333,8 +2333,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e4-fc8f-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e4-fc90-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e79-4d63-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e79-4d64-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 20,
@@ -2405,8 +2405,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-9201-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-9202-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e76-e30b-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e76-e30c-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 147,
@@ -2477,8 +2477,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e4-e187-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e4-e188-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e79-2d19-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e79-2d1a-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 37,
@@ -2549,8 +2549,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e4-e18d-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e4-e18e-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e79-2d1f-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e79-2d20-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 90,
@@ -2621,8 +2621,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e2-d791-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-d792-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-288d-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-288e-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 80,
@@ -2693,8 +2693,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-d2c9-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-d2ca-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-23bd-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-23be-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 8,
@@ -2765,8 +2765,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e2-dc73-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-dc74-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-2d67-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-2d68-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 50,
@@ -2837,8 +2837,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-dec5-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-dec6-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-2fb3-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-2fb4-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 616,
@@ -2909,8 +2909,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e3-d71d-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e3-d71e-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e78-292b-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e78-292c-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": null,
@@ -2981,8 +2981,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e2-e073-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-e074-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-3157-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-3158-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 122,
@@ -3053,8 +3053,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-8c57-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-8c58-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e76-dd55-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e76-dd56-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 54,
@@ -3125,8 +3125,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-ee33-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-ee34-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-4b75-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-4b76-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 25,
@@ -3197,8 +3197,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-fd65-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-fd66-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-4f7d-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-4f7e-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 97,
@@ -3269,8 +3269,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e0-50bf-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e0-50c0-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e74-a1c1-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e74-a1c2-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 87,
@@ -3341,8 +3341,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e0-50b9-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e0-50ba-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e74-a1bb-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e74-a1bc-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 48,
@@ -3413,8 +3413,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e5-255b-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e5-255c-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e79-7bdf-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e79-7be0-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 99,
@@ -3485,8 +3485,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e2-d32b-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-d32c-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-241f-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-2420-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 30,
@@ -3557,8 +3557,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e0-4ad7-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e0-4ad8-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e74-9be3-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e74-9be4-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 51,
@@ -3629,8 +3629,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e4-6b95-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e4-6b96-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e78-bc77-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e78-bc78-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 94,
@@ -3701,8 +3701,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-f1ed-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-f1ee-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-43f3-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-43f4-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 179,
@@ -3773,8 +3773,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-f955-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-f956-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-4fd9-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-4fda-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 29,
@@ -3845,8 +3845,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-fc55-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-fc56-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-509d-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-509e-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 154,
@@ -3917,8 +3917,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-dcb7-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-dcb8-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-2dab-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-2dac-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 148,
@@ -3989,8 +3989,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e2-7f35-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-7f36-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e76-d023-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e76-d024-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 97,
@@ -4061,8 +4061,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-caa9-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-caaa-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-1b9b-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-1b9c-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 47,
@@ -4133,8 +4133,8 @@ window.ALERGO_DATA = {
           "carPark": false
         },
         "caseIds": {
-          "stable": "63ee24e4-d361-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e4-d362-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e79-2569-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e79-256a-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 75,
@@ -4205,8 +4205,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-b1bd-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-b1be-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-085b-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-085c-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 5,
@@ -4277,8 +4277,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-ca9d-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-ca9e-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-1b8f-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-1b90-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 30,
@@ -4349,8 +4349,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-d651-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-d652-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e77-2587-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e77-2588-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 8,
@@ -4421,8 +4421,8 @@ window.ALERGO_DATA = {
           "carPark": true
         },
         "caseIds": {
-          "stable": "63ee24e2-7e6f-73f9-e063-b4200a0a0630",
-          "urgent": "63ee24e2-7e70-73f9-e063-b4200a0a0630"
+          "stable": "63fc8e76-cf5d-23de-e063-b4200a0a2356",
+          "urgent": "63fc8e76-cf5e-23de-e063-b4200a0a2356"
         },
         "stable": {
           "awaiting": 177,
